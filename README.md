@@ -66,7 +66,7 @@ Participants are encouraged to download the repository using the **Code → Down
 - [ROOT Documentation](https://root.cern/doc/master/)
 - [CMake Documentation](https://cmake.org/documentation/)
 
-## Author and Workshop Coordinator
+## Author
 
 **Dr. Mohammed Salim M.**  
 Assistant Professor & Head  
